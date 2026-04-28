@@ -1,0 +1,25 @@
+{
+  "_comment": "Hardcoded GD&T for the TDJ-25-P-50006-ARM-C arm drawing. Positions are in mm, model-space. Part is ~55.9 x 11.4 x 3.2 mm centered at origin.",
+  "gdt": [
+    {
+      "type": "DATUM_TAG",
+      "name": "A",
+      "x": 0.0, "y": 0.0, "z": -1.6
+    },
+    {
+      "type": "GTOL",
+      "name": "Position tolerance on holes",
+      "frame": ["\u2300", "0.1", "M", "A"],
+      "x": 0.0, "y": 15.0, "z": 1.6
+    }
+  ],
+  "hole_callouts": [
+    {
+      "name": "3X Ø6.35 THRU",
+      "value_str": "3X \u23006.35 \u00b10.1 THRU",
+      "dim_kind": "diameter",
+      "value": 6.35,
+      "x": 0.0, "y": 0.0, "z": 1.6
+    }
+  ]
+}

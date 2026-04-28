@@ -1,0 +1,19 @@
+# Uploaded SolidWorks files
+uploads/
+
+# Exported files
+exports/
+
+# Captures
+captures/
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Probe/debug scripts
+probe*.py
